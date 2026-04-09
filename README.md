@@ -1,6 +1,6 @@
-# Sound A - Music & Video Streaming Platform
+# Sound - Music & Video Streaming Platform
 
-"Sound A" is a modern, dynamic web application for streaming music and videos, inspired by popular entertainment platforms. It allows users to discover new music and videos, explore popular artists and channels, and interact with content through reviews and ratings. The platform features a responsive design, admin management for content, and user authentication.
+"Sound" is a modern, dynamic web application for streaming music and videos, inspired by popular entertainment platforms. It allows users to discover new music and videos, explore popular artists and channels, and interact with content through reviews and ratings. The platform features a responsive design, admin management for content, and user authentication.
 
 ## Features
 
